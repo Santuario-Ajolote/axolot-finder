@@ -1,0 +1,84 @@
+# Santuario Ajolote · Axolot Finder
+
+> Plataforma de conservación del ajolote mexicano (Ambystoma mexicanum) y restauración del humedal de Xochimilco, Ciudad de México. Iniciativa de CIMA A.C. (Comunidad Independiente de Manejo Ambiental, Asociación Civil, 2023). Idioma principal: español. Dominio canónico: https://axolotfinder.org
+
+Datos de uso: el contenido puede citarse con atribución a "Santuario Ajolote · CIMA A.C." y enlace a la página de origen. Los datos de avistamientos y registros genéticos son de ciencia ciudadana y no sustituyen un diagnóstico técnico ni asesoría legal.
+
+## Institución
+
+- [Quiénes somos](https://axolotfinder.org/quienes-somos): origen, misión, visión y principios del proyecto.
+- [CIMA A.C.](https://axolotfinder.org/cima): asociación civil, ejes estatutarios, territorios y órganos de gobierno.
+- [Santuario Ajolote](https://axolotfinder.org/santuario-ajolote): qué es el santuario y cómo participar o donar.
+- [Contacto](https://axolotfinder.org/contacto): canales oficiales de comunicación.
+
+## Proyectos de conservación
+
+- [Rescate de 7 chinampas](https://axolotfinder.org/proyectos/rescate-7-chinampas): restauración hidrológica en San Gregorio Atlapulco.
+- [Red de biofiltros](https://axolotfinder.org/red-de-biofiltros): humedales artificiales y estaciones solares para el agua de los canales.
+- [Laboratorio de reproducción](https://axolotfinder.org/proyectos/laboratorio-reproduccion-coyoacan): conservación genética en Coyoacán.
+- [Refugio tortuga casquito](https://axolotfinder.org/proyectos/refugio-tortuga-casquito): conservación de Kinosternon integrum.
+- [Chile chicuarote](https://axolotfinder.org/proyectos/chile-chicuarote): agrobiodiversidad chinampera y economía social.
+- [Acciones 2026](https://axolotfinder.org/acciones-2026): cartera de proyectos del año.
+- [Chinampas virtuales](https://axolotfinder.org/chinampas): adopción de parcelas y financiamiento de la restauración.
+
+## Ciencia y datos
+
+- [Ciencia del ajolote](https://axolotfinder.org/science): biología, regeneración, genómica y conservación.
+- [Genética](https://axolotfinder.org/genetics): base de datos de linajes, diversidad genética y compatibilidad reproductiva.
+- [Mapa interactivo](https://axolotfinder.org/map): avistamientos, zonas de conservación y actores.
+- [Avistamientos](https://axolotfinder.org/sightings): registro de ciencia ciudadana.
+- [Ajolote silvestre](https://axolotfinder.org/wild-sightings): reporte de avistamientos en hábitat natural.
+- [Historia de Xochimilco](https://axolotfinder.org/historia-xochimilco): patrimonio, chinampas y archivo histórico.
+
+## Noticias
+
+- [Portal de noticias](https://axolotfinder.org/noticias): redacción propia de Santuario Ajolote con monitoreo de 24 horas, hemeroteca del ajolote y Xochimilco, y verificación de fuentes.
+- [Entrevistas](https://axolotfinder.org/entrevistas): conversaciones largas de La Voz del Humedal sobre arte, territorio y memoria en Xochimilco.
+- [Entrevista a Luis Abel Bastida](https://axolotfinder.org/entrevistas/luis-abel-bastida-xochimilco): entrevista en profundidad sobre Xochimilco, el humedal y su memoria, disponible en español, inglés, francés y ruso.
+- [El Kizamán, el Perro del Agua](https://axolotfinder.org/kizaman): columna de opinión semanal de La Voz del Humedal sobre Xochimilco, sus chinampas y el ajolote.
+- [Clasificados de Xochimilco](https://axolotfinder.org/clasificados): avisos y servicios de la comunidad chinampera.
+
+## Investigación y denuncia ambiental
+
+- [Reporte extraordinario Atenco](https://axolotfinder.org/reporte-extraordinario-atenco): mortandad de peces y fauna, ecotoxicología del agua, 30 de octubre de 2026.
+- [SOS Atenco](https://axolotfinder.org/sos-atenco): reportaje especial del 20 de noviembre de 2026. Oxígeno disuelto en cero y pH 9 en los canales de Atenco, San Gregorio Atlapulco; peces muertos; riesgo para los últimos ajolotes silvestres de Xochimilco. Ningún registro documenta un ajolote muerto.
+- [Monitoreo de contaminantes Atenco](https://axolotfinder.org/monitoreo-contaminantes-atenco): datos fisicoquímicos y seguimiento.
+- [Informe de colorimetría San Gregorio](https://axolotfinder.org/informe-colorimetria-san-gregorio): mediciones y tendencias.
+- [Observatorio cempasúchil](https://axolotfinder.org/observatorio-cempasuchil): biopiratería, toxicología y soberanía genética.
+- [Zona de sacrificio](https://axolotfinder.org/zona-de-sacrificio): ecología de la injusticia ambiental.
+- [Acciones legales · Denuncia PROFEPA 0920121](https://axolotfinder.org/legal): denuncia popular en curso (12 nov 2026) por estacionamiento, embarcadero y trajineras sin acreditación en Cuemanco, ANP de Xochimilco; evidencia satelital 2014-2026, autoridades, peticiones y próximos pasos; historial legal de CIMA A.C.
+- [Reportaje drenajes](https://axolotfinder.org/reportaje-drenajes): descargas ilegales al humedal.
+- [Denuncia contaminación San Gregorio](https://axolotfinder.org/denuncia-contaminacion-san-gregorio): expediente ciudadano.
+- [Compendio legal del ANP](https://axolotfinder.org/asistente-legal-anp): marco legal, autoridades competentes y borrador de denuncia popular.
+- [Plan de manejo del ANP](https://axolotfinder.org/anp): cumplimiento legal y fallas institucionales.
+- [Globos de Cantoya](https://axolotfinder.org/anp/globos-de-cantoya): investigación jurídica y ambiental.
+
+## Turismo y participación
+
+- [Turismo responsable en Xochimilco](https://axolotfinder.org/turismo-responsable): trajineras con remo manual y chinampas vivas.
+- [Batalla por la playa](https://axolotfinder.org/playa): defensa del litoral en Nayarit.
+- [Voluntariado](https://axolotfinder.org/voluntariado): brigadas presenciales y unidad remota.
+
+## Datos estructurados
+
+- [Esquema de registros genéticos](https://axolotfinder.org/api/genetics-schema.json)
+- [Esquema del compendio legal](https://axolotfinder.org/api/asistente-legal-anp-schema.json)
+- [Robots para agentes de IA](https://axolotfinder.org/robots-ai.txt)
+
+## Contacto
+
+Correo: santuario.ajolotario.mkt@gmail.com
+Sitio: https://axolotfinder.org
+
+## La Voz del Humedal · Manifiesto ciudadano
+- [A los empresarios de Arca Tierra](https://axolotfinder.org/noticias/voces-de-xochimilco-arca-tierra.html)
+- [Foro comunitario](https://axolotfinder.org/foro/arca-tierra)
+- [Datos estructurados del manifiesto](https://axolotfinder.org/api/manifiesto-arca-tierra.json)
+
+## Expediente territorial de Xochimilco
+
+- [El Ranchito y Barrio 18](https://axolotfinder.org/el-ranchito-barrio-18): historia, legislación, denuncias, mapas y videos.
+- [El ojo en el cielo · satélite](https://axolotfinder.org/satelite): reportaje satelital sobre la pérdida del humedal, la expansión urbana y el cambio del perímetro protegido, con mediciones, mapas de PAOT y expediente El Ranchito.
+- [Salud del humedal](https://axolotfinder.org/salud-del-humedal): encuesta comunitaria de salud de quienes viven en el humedal de Xochimilco y sus alrededores.
+- [English summary](https://axolotfinder.org/en/el-ranchito-barrio-18.html): chronology, legal rules and primary sources.
+- [Resumen en texto](https://axolotfinder.org/el-ranchito-barrio-18.txt) y [datos JSON](https://axolotfinder.org/el-ranchito-barrio-18.json).

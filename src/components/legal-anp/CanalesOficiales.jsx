@@ -5,9 +5,11 @@ export default function CanalesOficiales({ canales = [] }) {
   return (
     <div className="grid sm:grid-cols-2 gap-3">
       {canales.map((c) => (
-        <div key={c.id} className="rounded-2xl border border-border bg-white p-4 shadow-sm">
-          <div className="flex items-start gap-2">
-            <ShieldAlert className="w-4 h-4 text-red-600 flex-shrink-0 mt-0.5" />
+        <div key={c.id} className="rounded-2xl border border-border bg-white p-4 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all">
+          <div className="flex items-start gap-2.5">
+            <div className="w-8 h-8 rounded-xl bg-red-50 border border-red-100 flex items-center justify-center flex-shrink-0">
+              <ShieldAlert className="w-4 h-4 text-red-600" />
+            </div>
             <div>
               <p className="text-sm font-bold text-foreground leading-snug">{c.nombre}</p>
               <p className="text-[11px] font-semibold uppercase tracking-wide text-red-700 mt-0.5">{c.ambito}</p>

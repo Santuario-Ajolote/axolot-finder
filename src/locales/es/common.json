@@ -1,0 +1,20 @@
+{
+  "app_title": "AxolotFinder - Conservación del Ajolote Mexicano",
+  "app_desc": "Plataforma de ciencia ciudadana para la conservación del ajolote (Ambystoma mexicanum) en Xochimilco, CDMX",
+  "nav_home": "Inicio",
+  "nav_science": "Ciencia",
+  "nav_conservation": "Conservación",
+  "nav_map": "Mapa",
+  "nav_forum": "Comunidad",
+  "nav_reports": "Reportes",
+  "page_title_home": "AxolotFinder - Santuario Digital del Ajolote",
+  "page_desc_home": "Observatorio ecológico ciudadano para Xochimilco. Monitoreo, genética y conservación del ajolote mexicano.",
+  "page_title_science": "Ciencia y Investigación - AxolotFinder",
+  "page_desc_science": "Enciclopedia científica sobre Ambystoma mexicanum, genómica, neurobiología y conservación.",
+  "page_title_conservation": "Conservación del Ajolote - Estado de Crisis Crítico",
+  "page_desc_conservation": "Análisis del estado de conservación ecológica del sistema lacustre Xochimilco-Tláhuac-Chalco.",
+  "breadcrumb_home": "Inicio",
+  "breadcrumb_science": "Ciencia",
+  "breadcrumb_conservation": "Conservación",
+  "breadcrumb_genetics": "Genética"
+}

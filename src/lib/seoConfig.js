@@ -29,7 +29,7 @@ export const SANTUARIO_AJOLOTE_SCHEMA = {
   name: 'Santuario Ajolote',
   alternateName: 'AxolotFinder',
   description: 'Santuario Ajolote · Axolot Finder: unimos ciencia, comunidad y turismo comunitario para rescatar al ajolote mexicano (Ambystoma mexicanum) y restaurar su hábitat en Xochimilco. Proyectos científicos, biofiltros, chinampas y conservación del humedal.',
-  url: 'https://axolotofinder.base44.app',
+  url: 'https://axolotfinder.org',
   image: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/7c2ee6c6f_Logotipopositivo2.png',
   sameAs: [
     'https://www.wikidata.org/wiki/Q141493672',
@@ -144,6 +144,48 @@ export const PAGE_SEO = {
     priority: 0.9,
   },
 
+  cima: {
+    path: '/cima',
+    titleEs: 'CIMA A.C. | Asociación civil ambiental en México — Santuario Ajolote',
+    titleEn: 'CIMA A.C. | Environmental Civil Association in Mexico — Santuario Ajolote',
+    descEs: 'CIMA A.C. (Comunidad Independiente de Manejo Ambiental) es una asociación civil mexicana sin fines de lucro constituida en 2023. Ciencia ciudadana, restauración ecológica y justicia socioambiental en Xochimilco y San Gregorio Atlapulco.',
+    descEn: 'CIMA A.C. (Comunidad Independiente de Manejo Ambiental) is a Mexican non-profit civil association founded in 2023. Citizen science, ecological restoration and socio-environmental justice in Xochimilco and San Gregorio Atlapulco.',
+    keywordsEs: 'CIMA A.C., asociación civil ambiental México, justicia ambiental comunitaria, ciencia ciudadana México, conservación Xochimilco, restauración ecológica, biofiltros humedales',
+    keywordsEn: 'CIMA A.C., environmental civil association Mexico, community environmental justice, citizen science Mexico, Xochimilco conservation, ecological restoration, wetland biofilters',
+    geo: GEO_PRESETS.xochimilco,
+    ogImage: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/bdd5a0a28_CIMA_LOGO_f-01.png',
+    schemaType: 'NGO',
+    priority: 0.9,
+  },
+
+  noticias: {
+    path: '/noticias',
+    titleEs: 'La Voz del Humedal | Periódico del Ajolote y Xochimilco — Santuario Ajolote',
+    titleEn: 'La Voz del Humedal | Axolotl and Xochimilco Newspaper — Santuario Ajolote',
+    descEs: 'Portal de noticias de Santuario Ajolote · CIMA A.C.: cobertura diaria del ajolote mexicano, el humedal de Xochimilco, la contaminación de los canales y la defensa del territorio. Redacción propia con reporteros, fotógrafos y verificación de fuentes.',
+    descEn: 'Santuario Ajolote · CIMA A.C. news portal: daily coverage of the Mexican axolotl, the Xochimilco wetland, canal pollution and territorial defense. In-house newsroom with reporters, photographers and source verification.',
+    keywordsEs: 'noticias del ajolote, noticias Xochimilco, portal de noticias ambiental, redacción Santuario Ajolote, ajolote mexicano noticias, contaminación canales Xochimilco, CIMA A.C. noticias, denuncia ambiental, hemeroteca ajolote',
+    keywordsEn: 'axolotl news, Xochimilco news, environmental news portal, Santuario Ajolote newsroom, Mexican axolotl news, Xochimilco canal pollution, CIMA A.C. news, environmental complaints',
+    geo: GEO_PRESETS.xochimilco,
+    ogImage: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/ee749fdc1_generated_image.png',
+    schemaType: 'CollectionPage',
+    priority: 0.9,
+  },
+
+  kizaman: {
+    path: '/kizaman',
+    titleEs: 'El Kizamán, el Perro del Agua | Columna de Opinión Semanal — La Voz del Humedal',
+    titleEn: 'El Kizamán, the Water Dog | Weekly Opinion Column — La Voz del Humedal',
+    descEs: 'Columna de opinión semanal de La Voz del Humedal: El Kizamán, el Perro del Agua, guardián de Xólotl, cuenta desde la orilla del canal lo que pasa con Xochimilco, sus chinampas y el ajolote mexicano.',
+    descEn: 'Weekly opinion column from La Voz del Humedal: El Kizamán, the Water Dog, guardian of Xólotl, reports from the canal bank on Xochimilco, its chinampas and the Mexican axolotl.',
+    keywordsEs: 'columna de opinión, El Kizamán, perro de agua, Xólotl, opinión Xochimilco, La Voz del Humedal, ajolote mexicano, chinampas, humedal, crítica ambiental, Santuario Ajolote, CIMA A.C.',
+    keywordsEn: 'opinion column, El Kizamán, water dog, Xólotl, Xochimilco opinion, La Voz del Humedal, Mexican axolotl, chinampas, wetland, environmental critique, Santuario Ajolote, CIMA A.C.',
+    geo: GEO_PRESETS.xochimilco,
+    ogImage: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/13399925b_generated_image.png',
+    schemaType: 'CollectionPage',
+    priority: 0.85,
+  },
+
   turismoResponsable: {
     path: '/turismo-responsable',
     titleEs: 'Turismo Ecológico en Xochimilco | Santuario Ajolote — Turismo que Rescata al Ajolote',
@@ -187,15 +229,16 @@ export const PAGE_SEO = {
 
   chileChicuarote: {
     path: '/proyectos/chile-chicuarote',
-    titleEs: 'Chile Chicuarote · Rescate Biocultural | Santuario Ajolote — Xochimilco',
-    titleEn: 'Chicuarote Chili · Biocultural Rescue | Santuario Ajolote — Xochimilco',
-    descEs: 'Rescate del chile chicuarote nativo de Xochimilco: agricultura tradicional, economía circular y conservación biocultural. Un proyecto del Santuario Ajolote · CIMA A.C.',
-    descEn: 'Rescue of the native chicuarote chili of Xochimilco: traditional agriculture, circular economy and biocultural conservation. A Santuario Ajolote · CIMA A.C. project.',
-    keywordsEs: 'chile chicuarote, Santuario Ajolote, Xochimilco, rescate del ajolote, agricultura tradicional, economía circular, chinampas, semillas nativas',
-    keywordsEn: 'chicuarote chili, axolotl sanctuary, Xochimilco, axolotl rescue, traditional agriculture, circular economy, chinampas, native seeds',
+    titleEs: 'Comprar Salsa de Chile Chicuarote Artesanal · Xochimilco | Santuario Ajolote',
+    titleEn: 'Buy Artisanal Chicuarote Chili Salsa · Xochimilco | Santuario Ajolote',
+    descEs: 'Compra la salsa botanera artesanal de chile chicuarote de San Gregorio Atlapulco, Xochimilco: edición limitada 2026 de 800 botellas, $150 pieza o $85 c/u en caja de 24. Cada compra financia la siembra chinampera, los biofiltros y el rescate del ajolote.',
+    descEn: 'Buy the artisanal chicuarote chili salsa from San Gregorio Atlapulco, Xochimilco: 2026 limited edition of 800 bottles, $150 per bottle or $85 each in a 24-bottle box. Every purchase funds chinampa farming, biofilters and axolotl rescue.',
+    keywordsEs: 'comprar salsa chile chicuarote, salsa artesanal Xochimilco, salsa botanera chicuarote, producto orgánico CDMX, chile chicuarote precio, caja de salsa chicuarote, chinampa San Gregorio Atlapulco, semillas nativas, economía social, rescate del chile chicuarote, punto de venta salsa artesanal Coyoacán, Santuario Ajolote, CIMA A.C.',
+    keywordsEn: 'buy chicuarote chili salsa, artisanal salsa Xochimilco, organic product Mexico City, chicuarote chili price, native seeds, chinampa San Gregorio Atlapulco, social economy, axolotl rescue, Santuario Ajolote, CIMA A.C.',
+    ogImage: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/da77305ca_4bd38334-1698-4c42-aeb2-ff4afbc2da3d.png',
     geo: GEO_PRESETS.xochimilco,
     schemaType: 'Project',
-    priority: 0.7,
+    priority: 0.9,
   },
 
   tortugaCasquito: {

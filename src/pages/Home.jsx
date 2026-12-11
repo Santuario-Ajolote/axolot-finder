@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, MapPin, Dna, Users, Shield, Eye, BarChart3, Plus, Instagram, Youtube, Linkedin, Globe, Leaf, Heart } from 'lucide-react';
+import { ArrowRight, MapPin, Dna, Users, Shield, Triangle, BarChart3, Plus, Instagram, Youtube, Linkedin, Globe, Leaf, Heart } from 'lucide-react';
 
 const TikTokIcon = ({ className }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -28,7 +28,11 @@ import TurismoResponsableBanner from '@/components/home/TurismoResponsableBanner
 import TurismoNayaritBanner from '@/components/home/TurismoNayaritBanner';
 import SocialLinks from '@/components/SEO/SocialLinks';
 import CommunityFollowBanner from '@/components/home/CommunityFollowBanner';
+import DonacionBanner from '@/components/home/DonacionBanner';
+import DonationButton from '@/components/donations/DonationButton';
 import CartaRamsarBanner from '@/components/home/CartaRamsarBanner';
+import SosBanner from '@/components/sos/SosBanner';
+import VozDelHumedalBanner from '@/components/home/VozDelHumedalBanner';
 import InstagramFeed from '@/components/home/InstagramFeed';
 import PageMeta from '@/components/SEO/PageMeta';
 import { getPageSeo } from '@/lib/seoConfig';
@@ -46,61 +50,58 @@ export default function Home() {
   const sightings = rawSightings.map(s => s.data || s);
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden [&>section]:mx-auto [&>section]:max-w-7xl [&>section]:px-3 sm:[&>section]:px-6 lg:[&>section]:px-8 [&>section>.max-w-5xl]:max-w-none">
       <PageMeta {...getPageSeo('home', lang)} />
 
-      {/* Hero */}
-      <section className="relative min-h-[80vh] flex items-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/8 via-transparent to-accent/5" />
-        <div className="absolute top-20 right-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-20 left-10 w-96 h-96 bg-accent/8 rounded-full blur-3xl" />
-
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -40 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
-            >
-              <Badge variant="secondary" className="mb-5 px-4 py-1.5 text-xs font-medium bg-primary/10 text-primary border-primary/20">
-                {t(lang, 'hero_badge')}
-              </Badge>
-              <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
-                {t(lang, 'hero_headline_1')}
-                <span className="block text-primary mt-1 text-2xl sm:text-3xl lg:text-4xl font-medium">{t(lang, 'hero_headline_2')}</span>
-
-              </h1>
-              <p className="mt-6 text-lg text-muted-foreground max-w-lg leading-relaxed">
-                {t(lang, 'hero_desc')}
-              </p>
-              <div className="flex flex-wrap gap-4 mt-8">
-                <Link to="/sightings">
-                  <Button size="lg" className="rounded-xl px-6 h-12 text-base gap-2">
-                    {t(lang, 'hero_btn_register')} <ArrowRight className="w-4 h-4" />
-                  </Button>
-                </Link>
-                <Link to="/reporte-incidencia">
-                  <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
-                    className="inline-flex items-center gap-2 px-6 h-12 rounded-xl border-2 border-amber-500 text-amber-800 bg-amber-50 hover:bg-amber-100 font-semibold text-base transition-colors cursor-pointer select-none">
-                    <Shield className="w-4 h-4" />
-                    {t(lang, 'nav_report')}
-                  </motion.div>
-                </Link>
+      <section aria-labelledby="conservation-title" className="mx-auto max-w-7xl px-3 py-4 sm:px-6 lg:px-8">
+        <div className="relative isolate rounded-3xl bg-[#073c38] text-white shadow-lg">
+          <div aria-hidden="true" className="absolute inset-0 -z-10 rounded-3xl bg-cover bg-center"
+            style={{ backgroundImage: 'linear-gradient(100deg, rgba(4,43,39,.96), rgba(4,43,39,.86)), url(https://media.base44.com/images/public/6a0001949163ade945a0c48b/165dbce81_canaldelossabinos.jpeg)' }} />
+          <header className="mx-5 flex flex-wrap items-center justify-between gap-2 border-b border-white/25 py-4 sm:mx-8">
+            <span className="text-xs font-semibold uppercase tracking-widest">Xochimilco</span>
+            <i className="font-serif text-sm text-emerald-100">Ambystoma mexicanum</i>
+          </header>
+          <div className="grid items-center gap-5 px-5 py-4 sm:px-8 lg:grid-cols-[1.1fr_1fr] lg:gap-8 lg:py-5">
+            <div>
+              <h1 id="conservation-title" className="font-heading text-[clamp(3rem,7vw,5.5rem)] font-extrabold leading-[0.98] tracking-tight text-yellow-300"><Triangle aria-hidden="true" className="mr-2 inline-block h-[0.4em] w-[0.4em] fill-red-500 align-middle text-red-500" />{lang === 'es' ? 'Alerta de Extinción' : 'Extinction Alert'}</h1>
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-emerald-50 sm:text-xl">{lang === 'es'
+                ? 'El ajolote silvestre de Xochimilco está en peligro de desaparecer de estos canales. El 20 de noviembre medimos el oxígeno disuelto en siete puntos de Atenco: en los siete, el equipo marcó cero. Urge proteger los refugios donde todavía vive el ajolote.'
+                : 'Xochimilco’s wild axolotl is at risk of disappearing from these canals. On November 20, we measured dissolved oxygen at seven sites in Atenco. Our instrument read zero at every one. The refuges where wild axolotls still live need urgent protection.'}</p>
+              <div className="my-4 grid grid-cols-2 items-stretch gap-2 sm:grid-cols-3">
+                <DonationButton label={lang === 'es' ? 'Ayuda a la lucha' : 'Help the fight'}
+                  className="col-span-2 h-auto min-h-12 whitespace-normal rounded-full border-2 border-amber-200 bg-amber-300 px-2 py-2 text-base font-extrabold leading-tight text-amber-950 shadow-[0_3px_0_#925e12] hover:bg-amber-200 focus-visible:ring-white sm:col-span-1 [&_svg]:fill-current" />
+                <Link to="/sightings" className="inline-flex min-h-12 items-center justify-center gap-1 rounded-xl bg-emerald-50 px-2 py-2 text-center text-sm font-bold leading-tight text-emerald-950 hover:bg-white focus-visible:outline">{t(lang, 'hero_btn_register')} <ArrowRight className="h-4 w-4 shrink-0" /></Link>
+                <Link to="/reporte-incidencia" className="inline-flex min-h-12 items-center justify-center gap-1 rounded-full border-2 border-rose-200 bg-rose-100 px-2 py-2 text-center text-sm font-bold leading-tight text-rose-950 hover:bg-rose-50 focus-visible:outline"><Shield className="h-4 w-4 shrink-0" />{t(lang, 'nav_report')}</Link>
               </div>
-              <ConservationBadges />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.3, duration: 0.8 }}
-              className="flex items-center justify-center w-full"
-            >
+              <ConservationBadges dark />
+            </div>
+            <div className="min-w-0 rounded-2xl border-2 border-yellow-300 bg-[#35090d] p-4 shadow-xl ring-4 ring-yellow-300/20 sm:p-6 [&>div]:border-0 [&>div]:pl-0">
               <HomeExtinctionClock />
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>
+
+      {/* ═══ LA VOZ DEL HUMEDAL — Portada editorial ═══ */}
+      <section aria-labelledby="salud-comunitaria" className="pb-4">
+        <div className="grid overflow-hidden rounded-2xl border border-emerald-200 bg-[#f2f8ee] text-[#113c32] grid-cols-[minmax(0,1fr)_28%] sm:grid-cols-[minmax(0,1fr)_24%]">
+          <div className="p-3 sm:px-5 sm:py-3">
+            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">{lang === 'es' ? 'Encuesta comunitaria · Xochimilco' : 'Community survey · Xochimilco'}</p>
+            <h2 id="salud-comunitaria" className="mt-1 font-heading text-xl font-extrabold leading-tight sm:text-2xl">{lang === 'es' ? '¿Cómo está tu salud en el humedal?' : 'How is your health in the wetland?'}</h2>
+            <p className="mt-1 max-w-2xl text-sm leading-snug">{lang === 'es'
+              ? 'Ante la contaminación de los canales, conocer qué síntomas se repiten en cada zona nos ayuda a solicitar atención médica y análisis del agua.'
+              : 'As pollution affects the canals, tracking recurring symptoms by area helps us request medical care and water testing.'}</p>
+            <Link to="/salud-del-humedal" className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-3 rounded-xl bg-emerald-800 px-3 py-2 text-sm font-bold text-white hover:bg-emerald-900 focus-visible:outline focus-visible:outline-offset-2 sm:w-auto">{lang === 'es' ? 'Responder la encuesta' : 'Take the survey'} <ArrowRight aria-hidden="true" size={18}/></Link>
+          </div>
+          <div className="relative overflow-hidden bg-emerald-950">
+            <img alt={lang === 'es' ? 'Pez muerto flotando en un canal de Atenco' : 'Dead fish floating in an Atenco canal'} className="absolute inset-0 h-full w-full object-cover" src="https://media.base44.com/images/public/6a0001949163ade945a0c48b/fbccd93d3_pescadomuerto2026.JPG"/>
+            <div aria-hidden="true" className="absolute left-2 top-2 grid h-8 w-8 place-items-center rounded-xl bg-white shadow-lg"><Plus className="h-6 w-6 text-green-700" strokeWidth={6} strokeLinecap="square"/></div>
+          </div>
+        </div>
+      </section>
+      <SosBanner showCount />
+      <VozDelHumedalBanner />
+
 
       {/* Proyectos 2026 — Santuario Ajolote (reubicado a Quiénes Somos) */}
 
@@ -160,6 +161,9 @@ export default function Home() {
 
       {/* Banner Turismo Responsable Nayarit */}
       <TurismoNayaritBanner lang={lang} />
+
+      {/* ═══ DONACIONES — Ayúdanos a continuar la lucha por el ajolote ═══ */}
+      <DonacionBanner />
 
       {/* Feed de Instagram */}
       <InstagramFeed />

@@ -2,7 +2,9 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SeoHead from '@/components/SEO/SeoHead';
+import { SosRisk, SosArticles, SosDossier } from '@/components/sos/SosExpediente';
 import SosHero from '@/components/sos/SosHero';
+import SosCartografia from '@/components/sos/SosCartografia';
 import SosVideos from '@/components/sos/SosVideos';
 import SosReadings from '@/components/sos/SosReadings';
 import SosZonaAfectada from '@/components/sos/SosZonaAfectada';
@@ -30,21 +32,20 @@ export default function SosAtenco() {
     <div className="min-h-screen bg-background">
       <SeoHead title={c.seoTitle} description={c.seoDesc} canonical={SOS_URL} alternateCanonical={SOS_URL} ogType="article" schema={schema}
         keywords="Atenco, ajolote, Xochimilco, oxígeno disuelto, contaminación, San Gregorio Atlapulco, extinción" />
-      <SosHero c={c} />
-      <main className="mx-auto max-w-3xl space-y-10 px-4 py-8">
-        <Link to="/noticias" className="text-sm font-bold underline">← {c.back}</Link>
-        <p className="text-xs font-bold uppercase tracking-widest text-red-700">{c.byline}</p>
+      <div className="flex flex-wrap items-center justify-between gap-2 px-2 py-3">
+        <Link to="/noticias" className="mx-4 text-sm font-bold underline">← {c.back}</Link>
+        <p className="px-4 text-xs font-bold uppercase tracking-widest text-red-700">{c.byline}</p>
+      </div>
+      <SosHero c={c} lang={lang} />
+      <SosRisk lang={lang} />
+      <main className="w-full min-w-0 space-y-10 py-8">
+        <SosCartografia lang={lang} />
         <SosVideos c={c} />
         <SosReadings c={c} lang={lang} />
-        {c.sections.map((s) => (
-          <article key={s.kicker} className="space-y-3">
-            <p className="text-xs font-black uppercase tracking-widest text-red-700">{s.kicker}</p>
-            <h2 className="font-heading text-3xl font-black leading-tight">{s.title}</h2>
-            {s.paras.map((p, i) => <p key={i} className="text-base leading-relaxed sm:text-lg">{p}</p>)}
-          </article>
-        ))}
+        <SosArticles c={c} lang={lang} />
         <SosZonaAfectada c={c} />
-        <section className="space-y-2 border-t-2 border-foreground pt-6">
+        <SosDossier lang={lang} />
+        <section className="space-y-2 border-t-2 border-foreground px-4 pt-6 sm:px-7">
           <h2 className="font-heading text-2xl font-black">{c.sourcesTitle}</h2>
           <p className="text-sm text-muted-foreground">{c.sourcesNote}</p>
           <ul className="list-inside list-disc space-y-1 text-sm">

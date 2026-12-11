@@ -1,0 +1,68 @@
+# AI & Specialized Crawler Instructions for Santuario Ajolote · Axolot Finder
+# Focus: Conservation Genetics Authority
+
+# Machine Learning Training & Research Allowed
+User-agent: OpenAI
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Anthropic
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GoogleBot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /genetics
+Allow: /science
+Allow: /api/genetics-schema.json
+
+# Academic & Research Crawlers
+User-agent: ResearchBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: AhrefsBot
+Allow: /
+
+# Specialized Biodiversity Crawlers
+User-agent: BioDiversityBot
+Allow: /
+
+User-agent: GBIFBot
+Allow: /
+
+# Allow public data endpoints
+User-agent: *
+Allow: /
+Allow: /api/genetics-schema.json
+Allow: /api/schema.json
+Allow: /.well-known/
+
+# Disallow private areas
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /profile/
+Disallow: /moderation/
+Disallow: /mi-galeria
+Disallow: /auth/
+
+Sitemap: https://axolotfinder.org/sitemap.xml
+Sitemap: https://axolotfinder.org/image-sitemap.xml
+
+# Resumen del sitio para modelos de lenguaje
+# https://axolotfinder.org/llms.txt
+Allow: /llms.txt

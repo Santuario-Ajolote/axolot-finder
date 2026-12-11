@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <!-- ═══ Página Principal ═══ -->
@@ -461,4 +461,14 @@
   <url><loc>https://axolotfinder.org/noticias/voces-de-xochimilco-arca-tierra-ru.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://axolotfinder.org/foro/arca-tierra</loc></url>
 <url><loc>https://axolotfinder.org/clasificados</loc></url>
+  <url><loc>https://axolotfinder.org/noticias/cuando-nos-llevaron-el-agua.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://axolotfinder.org/noticias/xochimilco-en-el-visor.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://axolotfinder.org/noticias/cine-xochimilco.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://axolotfinder.org/el-ranchito-barrio-18</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://axolotfinder.org/el-ranchito-barrio-18" /><xhtml:link rel="alternate" hreflang="en" href="https://axolotfinder.org/en/el-ranchito-barrio-18.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://axolotfinder.org/el-ranchito-barrio-18" /></url>
+  <url><loc>https://axolotfinder.org/en/el-ranchito-barrio-18.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://axolotfinder.org/el-ranchito-barrio-18" /><xhtml:link rel="alternate" hreflang="en" href="https://axolotfinder.org/en/el-ranchito-barrio-18.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://axolotfinder.org/el-ranchito-barrio-18" /></url>
+  <url><loc>https://axolotfinder.org/satelite</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://axolotfinder.org/salud-del-humedal</loc></url>
+ <url><loc>https://axolotfinder.org/entrevistas</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+ <url><loc>https://axolotfinder.org/entrevistas/luis-abel-bastida-xochimilco</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+ <url><loc>https://axolotfinder.org/kizaman</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

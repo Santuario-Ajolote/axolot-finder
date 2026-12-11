@@ -10,7 +10,6 @@ import { getPageSeo } from '@/lib/seoConfig';
 import GlobosHero from '@/components/anp/globos/GlobosHero';
 import GlobosSection from '@/components/anp/globos/GlobosSection';
 import ReglasANP from '@/components/anp/globos/ReglasANP';
-import DictamenTable from '@/components/anp/globos/DictamenTable';
 import VelasCompare from '@/components/anp/globos/VelasCompare';
 import AfectacionesGrid from '@/components/anp/globos/AfectacionesGrid';
 import FuentesList from '@/components/anp/globos/FuentesList';
@@ -142,8 +141,6 @@ export default function GlobosCantoyaPage() {
             </p>
           </div>
         </GlobosSection>
-
-        <DictamenTable />
 
         {/* ── II. Globos de Cantoya ── */}
         <GlobosSection id="globos" num="II" tone="rose" icon={Flame} title="Globos de Cantoya: el problema del fuego sin control">

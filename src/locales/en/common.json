@@ -1,0 +1,20 @@
+{
+  "app_title": "AxolotFinder - Mexican Axolotl Conservation",
+  "app_desc": "Citizen science platform for the conservation of the axolotl (Ambystoma mexicanum) in Xochimilco, Mexico City",
+  "nav_home": "Home",
+  "nav_science": "Science",
+  "nav_conservation": "Conservation",
+  "nav_map": "Map",
+  "nav_forum": "Community",
+  "nav_reports": "Reports",
+  "page_title_home": "AxolotFinder - Digital Sanctuary of the Axolotl",
+  "page_desc_home": "Citizen ecological observatory for Xochimilco. Monitoring, genetics and conservation of the Mexican axolotl.",
+  "page_title_science": "Science and Research - AxolotFinder",
+  "page_desc_science": "Scientific encyclopedia on Ambystoma mexicanum, genomics, neurobiology and conservation.",
+  "page_title_conservation": "Axolotl Conservation - Critical Crisis Status",
+  "page_desc_conservation": "Analysis of the ecological conservation status of the Xochimilco-Tláhuac-Chalco lacustrine system.",
+  "breadcrumb_home": "Home",
+  "breadcrumb_science": "Science",
+  "breadcrumb_conservation": "Conservation",
+  "breadcrumb_genetics": "Genetics"
+}

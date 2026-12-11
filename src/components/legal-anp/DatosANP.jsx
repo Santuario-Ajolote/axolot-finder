@@ -1,6 +1,9 @@
 import React from 'react';
 import { MapPin, ArrowUpRight, Landmark } from 'lucide-react';
 
+const FOTO =
+  'https://media.base44.com/images/public/6a0001949163ade945a0c48b/67fc1810f_generated_image.png';
+
 export default function DatosANP({ anp, mapas = [], marcoLegal = [] }) {
   if (!anp) return null;
 
@@ -14,16 +17,27 @@ export default function DatosANP({ anp, mapas = [], marcoLegal = [] }) {
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
-        <div className="flex items-start gap-2">
-          <Landmark className="w-4 h-4 text-emerald-800 flex-shrink-0 mt-0.5" />
-          <p className="text-sm font-bold text-emerald-950 leading-snug">{anp.nombre}</p>
+      <div className="rounded-3xl overflow-hidden border border-emerald-200 bg-white shadow-sm">
+        <div className="relative h-32 sm:h-40">
+          <img
+            src={FOTO}
+            alt="Canales y chinampas del ANP de Xochimilco"
+            className="w-full h-full object-cover object-center"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-emerald-950 via-emerald-950/70 to-transparent" />
+          <div className="absolute inset-0 flex items-end p-3.5">
+            <div className="flex items-start gap-2">
+              <Landmark className="w-4 h-4 text-amber-300 flex-shrink-0 mt-0.5" />
+              <p className="text-sm font-bold text-white leading-snug drop-shadow">{anp.nombre}</p>
+            </div>
+          </div>
         </div>
-        <dl className="mt-3 space-y-2">
+        <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 bg-emerald-50/50">
           {fichas.map((f) => (
-            <div key={f.label}>
+            <div key={f.label} className="rounded-xl bg-white border border-emerald-100 px-3 py-2">
               <dt className="text-[10px] font-bold uppercase tracking-wider text-emerald-800">{f.label}</dt>
-              <dd className="text-xs text-foreground/80 leading-relaxed">{f.value}</dd>
+              <dd className="text-xs text-foreground/80 leading-relaxed mt-0.5">{f.value}</dd>
             </div>
           ))}
         </dl>

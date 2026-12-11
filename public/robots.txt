@@ -25,6 +25,15 @@ Allow: /playacocinas/turismo
 Allow: /playa
 Allow: /informe-colorimetria-san-gregorio
 Allow: /monitoreo-contaminantes-atenco
+Allow: /sos-atenco
+Allow: /reporte-extraordinario-atenco
+Allow: /satelite
+Allow: /noticias
+Allow: /entrevistas
+Allow: /kizaman
+Allow: /clasificados
+Allow: /salud-del-humedal
+Allow: /el-ranchito-barrio-18
 Allow: /about
 Allow: /contacto
 Allow: /voluntariado
@@ -33,6 +42,7 @@ Allow: /voluntariado/brigadas
 Allow: /certificado
 Allow: /red-de-biofiltros
 Allow: /acciones-2026
+Allow: /legal
 Allow: /acciones-legales
 Allow: /carta-ramsar
 Allow: /proyectos/rescate-7-chinampas
@@ -46,12 +56,13 @@ Allow: /asistente-legal-anp
 Allow: /asistente-legal-anp.txt
 Allow: /api/asistente-legal-anp-schema.json
 
-Disallow: /admin/
-Disallow: /dashboard/
-Disallow: /profile/
-Disallow: /moderation/
-Disallow: /private/
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /moderation
+Disallow: /private
 Disallow: /mi-galeria
+Disallow: /oauth/consent
 Disallow: /api/
 
 # Google Bot
@@ -83,6 +94,11 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# Resumen del sitio para modelos de lenguaje
+Allow: /llms.txt
+
 # Sitemaps
 Sitemap: https://axolotfinder.org/sitemap.xml
 Sitemap: https://axolotfinder.org/image-sitemap.xml
+Sitemap: https://axolotfinder.org/turismo-responsable-image-sitemap.xml
+Sitemap: https://axolotfinder.org/playa-image-sitemap.xml

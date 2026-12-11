@@ -32,7 +32,7 @@ export const READINGS = [
 const es = {
   seoTitle: 'SOS Atenco: oxígeno cero y riesgo para los últimos ajolotes de Xochimilco | La Voz del Humedal',
   seoDesc: 'Reportaje especial: oxígeno disuelto en cero y pH 9 en los canales de Atenco, San Gregorio Atlapulco. Peces muertos y riesgo para los últimos ajolotes silvestres de Xochimilco.',
-  alert: 'ALERTA AMBIENTAL · CONTINGENCIA EN CURSO',
+  alert: 'ALERTA AMBIENTAL · CONTINGENCIA REPORTADA POR CIMA',
   headline: 'SOS ATENCO',
   sub: 'Oxígeno en CERO en todos los puntos medidos. Peces muertos. ¿Y si esta agua alcanza a los últimos ajolotes de Xochimilco?',
   chips: ['O₂ = 0', 'pH 9', 'PECES MUERTOS', 'RIESGO DE EXTINCIÓN LOCAL'],
@@ -44,10 +44,10 @@ const es = {
   videosNote: 'Videos de campo sin audio, tomados por el equipo de Santuario Ajolote A.C. y CIMA A.C.',
   readingsTitle: 'Lecturas del recorrido del 20 de noviembre (puntos 1 a 5)',
   readingsNote: 'MAX = extremo de la escala de la tira reactiva; no permite saber cuánto más alta podría ser la lectura. El cero de oxígeno corresponde al parte general de todo el recorrido.',
-  zoneTitle: 'Así se extiende la contaminación',
-  zoneExtentLabel: 'Extensión del corredor muestreado',
-  zoneExtent: '3 km aproximados',
-  zoneExtentNote: 'Según el reporte de CIMA A.C., el muestreo exploratorio cubrió un corredor aproximado de 3 kilómetros, desde el Canal Nacional hacia el bordo próximo a la Laguna de San Gregorio Atlapulco, con los sectores agrícolas y cuerpos de agua de los parajes La Espejera, Tlamelaqui/Tlamelaca, Zacapa y Axoyopan.',
+  zoneTitle: 'Los canales señalados desde Atenco',
+  zoneExtentLabel: 'Longitud acumulada de la red señalada',
+  zoneExtent: '18,75 km',
+  zoneExtentNote: 'El mapa comunitario del 20 de noviembre suma 62 trazos rojos. Los siete puntos de muestreo son estaciones concretas. El avance amarillo ilustra la conexión entre canales. La extensión efectiva del episodio requiere mediciones por tramo.',
   zoneImagesNote: 'Imágenes demostrativas del recorrido: la red de canales y las siete estaciones de monitoreo del 20 de noviembre, marcadas a mano sobre la fotografía satelital. No son un levantamiento topográfico.',
   zoneImages: [
     {
@@ -70,9 +70,6 @@ const es = {
     'PAOT · Expediente 2010-0201-SPA-124, San Luis Tlaxialtemalco',
     'El Heraldo de México · Protesta por el Colector Actopan, diciembre de 2022',
     'La Razón · Reclamos de abasto de los pueblos, octubre de 2024',
-    'El País · Entrevista a Luis Zambrano, mayo de 2026',
-    'Grupo Animal · Resultados preliminares y ADN ambiental en Xochimilco',
-    'UNAM Global · Estimaciones históricas del ajolote en Xochimilco',
     'Gaceta Oficial · Programa de Manejo de los Ejidos de Xochimilco y San Gregorio',
   ],
   sourcesNote: 'La reconstrucción de octubre y noviembre procede de los partes de Santuario Ajolote A.C. y CIMA A.C. Al cierre, el expediente no incluía un dictamen oficial sobre el episodio del 20 de noviembre. Ningún registro documenta un ajolote muerto.',
@@ -94,17 +91,10 @@ const es = {
       'En septiembre de 2024, el equipo comunitario ya comparaba el agua que llegaba por el exterior de un sistema de biofiltros con la que encontraba dentro. La red histórica tenía cuatro estaciones. Entre septiembre de 2024 y septiembre de 2026 se hicieron nueve jornadas.',
       'En los primeros cinco puntos del 20 de noviembre, el equipo dictó el mismo conjunto de lecturas: oxígeno disuelto en cero, pH 9 y alcalinidad, bromo, nitritos y nitratos en el máximo de la escala; también presencia de hierro y de ácido cianúrico. En los puntos 6 y 7 dejó de observar las señales de ácido cianúrico y de un indicador dictado como «flor». Entre el quinto y el sexto hay un lugar concreto al que volver con los chinamperos.',
     ] },
-    { kicker: 'EL AJOLOTE SILVESTRE', title: 'Todavía había una señal de vida', paras: [
-      'En mayo de 2026, el ecólogo Luis Zambrano, del Instituto de Biología de la UNAM, explicó a El País que seguían existiendo ajolotes silvestres en Xochimilco, probablemente menos que en 2014. Una fase preliminar de la investigación detectó ADN ambiental de ajolote aun sin capturar ejemplares.',
-      'La UNAM ha divulgado dos estimaciones históricas: unos 6,000 ajolotes por kilómetro cuadrado en 1998 y alrededor de 35 en 2014. Nadie puede convertirlas en un conteo del embarcadero en noviembre de 2026, pero explican por qué perder incluso un pequeño refugio podría tener consecuencias desproporcionadas.',
-      'Podríamos estar presenciando una etapa de la desaparición del ajolote en vida silvestre. Afirmar hoy la extinción total de la especie borraría el dato más valioso que tenemos para actuar: todavía se han encontrado señales de vida en Xochimilco. La pregunta para la autoridad es qué hará con esa oportunidad.',
-    ] },
-    { kicker: 'LAS EXIGENCIAS DE ATENCO', title: 'Qué deben poder saber las familias al terminar la inspección', paras: [
-      'Santuario Ajolote A.C. y CIMA A.C. solicitan que el Gobierno de la Ciudad de México y la Alcaldía Xochimilco coordinen hoy una inspección con las autoridades ambientales y del agua.',
-      '¿Qué está entrando al canal? Recorrer las coladeras a cielo abierto señaladas por la comunidad, identificar quién las opera y tomar muestras en la salida y a ambos lados. La regla 30 del programa de manejo prohíbe verter aguas residuales dentro del área protegida.',
-      '¿Hasta dónde llega y qué queda expuesto? Medir de nuevo el oxígeno con equipo independiente y a distintas horas, publicar el mapa por tramo y revisar los ramales que alimentan parcelas y refugios.',
-      '¿Quién responderá? Entregar folio, dependencia responsable, resultados con fecha y método y calendario de seguimiento, y hacer públicos los resultados en los pueblos.',
-      'Si uno de los últimos ajolotes silvestres de Xochimilco depende de un ramal conectado con Atenco, su suerte puede decidirse antes de que alguien vuelva a verlo. Ésa es la razón para acudir ahora.',
+    { kicker: 'EL AJOLOTE SILVESTRE', title: 'La señal de vida que documentó CIMA A.C.', paras: [
+      'El 17 de julio de 2026, durante el mantenimiento de un apantle en restauración, el equipo de CIMA A.C. vio un individuo entre ramas sumergidas en San Gregorio Atlapulco. Lo filmó durante aproximadamente un minuto, sin capturarlo. La observación 387789641 de la cuenta cimaac alcanzó grado de investigación como Ambystoma mexicanum en iNaturalist.',
+      'Al cierre del 20 de noviembre de 2026, fue el registro más reciente de la consulta mundial de iNaturalist para la especie, filtrada por organismos silvestres y grado de investigación y ordenada por fecha de observación. La fecha corresponde al encuentro. Otras fichas del equipo sobre ese encuentro no representan animales adicionales.',
+      'El censo original de CIMA reunió 595 entrevistas entre 2019 y 2023 en tres zonas. Consigna dos avistamientos en San Gregorio, en 2020 y 2021, y ninguno en las otras dos zonas consultadas. Su índice de integridad biótica fue 6 de 25. Los testimonios describen la rareza de los encuentros. Para estimar cuántos individuos sobreviven harían falta muestreos que midan también la probabilidad de detectarlos.',
     ] },
   ],
 };
@@ -113,7 +103,7 @@ const en = {
   ...es,
   seoTitle: 'SOS Atenco: zero oxygen and risk to the last axolotls of Xochimilco | La Voz del Humedal',
   seoDesc: 'Special report: dissolved oxygen at zero and pH 9 in the Atenco canals, San Gregorio Atlapulco. Dead fish and risk to the last wild axolotls of Xochimilco.',
-  alert: 'ENVIRONMENTAL ALERT · ONGOING EMERGENCY',
+  alert: 'ENVIRONMENTAL ALERT · EMERGENCY REPORTED BY CIMA',
   sub: 'Oxygen at ZERO at every point measured. Dead fish. What if this water reaches the last axolotls of Xochimilco?',
   chips: ['O₂ = 0', 'pH 9', 'DEAD FISH', 'LOCAL EXTINCTION RISK'],
   cta: 'Read the SOS report',
@@ -124,10 +114,10 @@ const en = {
   videosNote: 'Field videos without audio, recorded by Santuario Ajolote A.C. and CIMA A.C.',
   readingsTitle: 'Readings from the November 20 survey (points 1 to 5)',
   readingsNote: 'MAX = top of the test-strip scale; it cannot show how much higher the real value is. The zero oxygen reading applies to the whole survey.',
-  zoneTitle: 'How far the contamination extends',
-  zoneExtentLabel: 'Length of the surveyed corridor',
-  zoneExtent: 'About 3 km',
-  zoneExtentNote: 'According to the CIMA A.C. report, the exploratory survey covered a corridor of roughly 3 kilometres, from the Canal Nacional toward the bank next to the San Gregorio Atlapulco lagoon, including the farmed areas and water bodies of the La Espejera, Tlamelaqui/Tlamelaca, Zacapa and Axoyopan parajes.',
+  zoneTitle: 'Canals reported around Atenco',
+  zoneExtentLabel: 'Combined length of reported canal branches',
+  zoneExtent: '18.75 km',
+  zoneExtentNote: 'The November 20 community map totals 62 red lines. Seven stations mark discrete sampling sites. Yellow illustrates channel connections. The extent of the event requires measurements along each branch.',
   zoneImagesNote: 'Illustrative images of the survey: the canal network and the seven monitoring stations of November 20, marked by hand on the satellite photo. They are not a topographic survey.',
   zoneImages: [
     {
@@ -158,13 +148,10 @@ const en = {
     { kicker: 'TWO YEARS OF MONITORING', title: 'What was already known before the fish were found', paras: [
       'Between September 2024 and September 2026 the community team held nine monitoring days across a four-station network. On November 20, the first five points showed the same readings: zero oxygen, pH 9, and alkalinity, bromine, nitrites and nitrates at the top of the scale, plus iron and cyanuric acid. Between points 5 and 6 there is a concrete place to return to with the chinampa farmers.',
     ] },
-    { kicker: 'THE WILD AXOLOTL', title: 'There was still a sign of life', paras: [
-      'In May 2026, ecologist Luis Zambrano (UNAM) told El País that wild axolotls still exist in Xochimilco, probably fewer than in 2014. Preliminary work detected axolotl environmental DNA. UNAM estimates cite about 6,000 per km² in 1998 and about 35 in 2014.',
-      'We may be witnessing a stage in the disappearance of the wild axolotl. Declaring total extinction today would erase the most valuable fact we have: signs of life still exist in Xochimilco. The question for the authorities is what they will do with that opportunity.',
-    ] },
-    { kicker: 'THE DEMANDS OF ATENCO', title: 'What families must be able to know after the inspection', paras: [
-      'Santuario Ajolote A.C. and CIMA A.C. ask Mexico City’s government and the Xochimilco borough to coordinate an inspection today with environmental and water authorities: trace what enters the canal from open drains, re-measure oxygen with independent equipment at different hours, publish a stretch-by-stretch map, and deliver a case number, responsible agency, dated results and a follow-up schedule.',
-      'If one of the last wild axolotls depends on a branch connected to Atenco, its fate may be decided before anyone sees it again. That is the reason to act now.',
+    { kicker: 'THE WILD AXOLOTL', title: 'The encounter documented by CIMA A.C.', paras: [
+      'On July 17, 2026, CIMA A.C. filmed an individual among submerged branches in a restored canal in San Gregorio Atlapulco for about a minute without handling it. Observation 387789641 by cimaac reached research grade as Ambystoma mexicanum on iNaturalist.',
+      'As of November 20, it was the latest worldwide iNaturalist observation for this species when filtered for wild organisms and research grade and sorted by observation date. Other entries covering this encounter do not indicate additional animals.',
+      'CIMA’s original 2019–2023 survey included 595 interviews across three areas. It recorded two sightings in San Gregorio, in 2020 and 2021, and none in the other two surveyed areas. Its biotic integrity score was 6/25. Estimating population size requires accounting for the probability of detection.',
     ] },
   ],
 };

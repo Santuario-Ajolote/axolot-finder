@@ -21,10 +21,11 @@ import DemandaArcaTierra from '@/components/science/DemandaArcaTierra';
 import ExtinctionClock from '@/components/science/ExtinctionClock';
 import HistoriaXochimilcoInline from '@/components/science/HistoriaXochimilcoInline';
 import ReportajeDrenajes from '@/components/reportajes/ReportajeDrenajes';
-import NoticiasTab from '@/components/historia/NoticiasTab';
+import ObservatorioNoticiasBanner from '@/components/noticias/ObservatorioNoticiasBanner';
 import SubmitPublicationForm from '@/components/science/SubmitPublicationForm';
 import CommunityPublications from '@/components/science/CommunityPublications';
 import ConservationMap from '@/pages/ConservationMap';
+import ScienceHero from '@/components/science/ScienceHero';
 
 
 const DUMMERIL_ESPECIES = [
@@ -613,64 +614,7 @@ export default function Science() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <PageMeta {...getPageSeo('ciencia', 'es')} />
 
-      {/* ── Hero editorial header ── */}
-      <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="mb-8">
-        <div className="relative rounded-3xl overflow-hidden">
-          {/* Background gradient */}
-          <div className="absolute inset-0 bg-gradient-to-r from-primary via-teal-700 to-blue-800" />
-          <div className="absolute inset-0 opacity-20"
-            style={{ backgroundImage: "url('https://media.base44.com/images/public/6a0001949163ade945a0c48b/faa85d842_Ajolote_02.jpg')", backgroundSize: 'cover', backgroundPosition: 'center' }} />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-transparent" />
-
-          <div className="relative z-10 px-6 py-8 md:px-10 md:py-10 flex flex-col md:flex-row items-start md:items-center gap-6">
-            <div className="flex-1">
-              {/* Label strip */}
-              <div className="flex flex-wrap gap-2 mb-4">
-                <span className="inline-flex items-center gap-1.5 bg-yellow-400/20 border border-yellow-400/40 text-yellow-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
-                  🔬 Ciencia
-                </span>
-                <span className="inline-flex items-center gap-1.5 bg-blue-400/20 border border-blue-400/40 text-blue-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
-                  📚 Academia
-                </span>
-                <span className="inline-flex items-center gap-1.5 bg-red-400/20 border border-red-400/40 text-red-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
-                  ⚖️ Gobierno
-                </span>
-                <span className="inline-flex items-center gap-1.5 bg-emerald-400/20 border border-emerald-400/40 text-emerald-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">
-                  🏛️ Historia
-                </span>
-              </div>
-              <h1 className="font-heading text-3xl md:text-4xl font-bold text-white leading-tight mb-2">
-                Historia, Academia, Ciencia y Gobierno
-              </h1>
-              <p className="text-white/75 text-sm md:text-base max-w-xl leading-relaxed">
-                Enciclopedia científica · Investigaciones internacionales · Acciones legales · Gobierno del <em>Ambystoma mexicanum</em>
-              </p>
-            </div>
-            {/* Stats grid — 3 cols × 4 rows */}
-            <div className="grid grid-cols-3 gap-1.5 shrink-0 w-[210px]">
-              {[
-                { n: '18', label: 'Publicaciones', color: 'bg-yellow-400/20 border-yellow-400/30 text-yellow-100' },
-                { n: '9', label: 'Países', color: 'bg-blue-400/20 border-blue-400/30 text-blue-100' },
-                { n: '32 Gb', label: 'Genoma', color: 'bg-emerald-400/20 border-emerald-400/30 text-emerald-100' },
-                { n: '99.4%', label: 'Declive', color: 'bg-red-400/20 border-red-400/30 text-red-100' },
-                { n: '60+', label: 'Labs globales', color: 'bg-cyan-400/20 border-cyan-400/30 text-cyan-100' },
-                { n: '1864', label: 'Neotenia', color: 'bg-amber-400/20 border-amber-400/30 text-amber-100' },
-                { n: collapse.toFixed(2) + '%', label: 'Colapso', color: 'bg-red-400/20 border-red-400/30 text-red-100' },
-                { n: '2', label: 'Avistamientos', color: 'bg-red-400/20 border-red-400/30 text-red-100' },
-                { n: '11', label: 'Familias gen.', color: 'bg-teal-400/20 border-teal-400/30 text-teal-100' },
-                { n: '800+', label: 'Reproducidos', color: 'bg-orange-400/20 border-orange-400/30 text-orange-100' },
-                { n: '34', label: 'A París 1863', color: 'bg-indigo-400/20 border-indigo-400/30 text-indigo-100' },
-                { n: '10×', label: 'vs humano', color: 'bg-pink-400/20 border-pink-400/30 text-pink-100' },
-              ].map(s => (
-                <div key={s.n} className={`rounded-xl border px-1.5 py-2 text-center ${s.color}`}>
-                  <p className="text-sm font-bold font-heading leading-tight">{s.n}</p>
-                  <p className="text-[9px] mt-0.5 opacity-80 leading-tight">{s.label}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </motion.div>
+      <ScienceHero collapse={collapse} />
 
       <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
         {/* Navigation tabs — pill style con colores por sección */}
@@ -967,18 +911,7 @@ export default function Science() {
 
         {/* NOTICIAS AUTOMÁTICAS */}
         <TabsContent value="noticias">
-          <div className="rounded-2xl bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-700 px-6 py-5 mb-6">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center text-xl">
-                📰
-              </div>
-              <div>
-                <h2 className="font-heading text-xl font-bold text-white">Noticias del Día</h2>
-                <p className="text-blue-100 text-xs mt-0.5">Actualización automática diaria · Drenajes, calidad del agua y ajolote</p>
-              </div>
-            </div>
-          </div>
-          <NoticiasTab />
+          <ObservatorioNoticiasBanner />
         </TabsContent>
 
         {/* REPORTAJE DRENAJES */}

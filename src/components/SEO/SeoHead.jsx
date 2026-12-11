@@ -10,11 +10,11 @@ export default function SeoHead({
   ogImage,
   ogType = 'website',
   schema = null,
-  lang = 'es',
+  lang,
   geo = null
 }) {
   const { i18n } = useTranslation();
-  const currentLang = i18n?.language || lang;
+  const currentLang = lang || i18n?.language || 'es';
 
   useEffect(() => {
     // Title
@@ -56,6 +56,8 @@ export default function SeoHead({
     updateMeta('og:type', ogType);
     updateMeta('og:locale', currentLang === 'en' ? 'en_US' : 'es_MX');
     if (ogImage) updateMeta('og:image', ogImage);
+    updateMeta('og:site_name', 'Santuario Ajolote');
+    if (canonical) updateMeta('og:url', canonical);
 
     // Twitter Card
     const updateTwitter = (name, content) => {
@@ -99,7 +101,9 @@ export default function SeoHead({
       updateHreflang('es', canonical);
       updateHreflang('x-default', canonical);
     }
-    if (alternateCanonical) {
+    // Solo declarar "en" si apunta a una URL realmente distinta:
+    // una misma URL con dos hreflang es un error para Google.
+    if (alternateCanonical && alternateCanonical !== canonical) {
       updateHreflang('en', alternateCanonical);
     }
 
@@ -122,8 +126,34 @@ export default function SeoHead({
       }
     }
 
-    // JSON-LD Schema
-    if (schema) {
+    // JSON-LD Schema — si la página no define uno propio, se genera uno base
+    const finalSchema = schema || (canonical ? {
+      '@context': 'https://schema.org',
+      '@type': ogType === 'article' ? 'Article' : 'WebPage',
+      name: title,
+      ...(ogType === 'article' ? { headline: title } : {}),
+      description,
+      url: canonical,
+      inLanguage: currentLang === 'en' ? 'en' : 'es-MX',
+      isPartOf: { '@type': 'WebSite', name: 'Santuario Ajolote · Axolot Finder', url: 'https://axolotfinder.org' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Santuario Ajolote · CIMA A.C.',
+        url: 'https://axolotfinder.org/cima',
+        logo: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/7c2ee6c6f_Logotipopositivo2.png',
+      },
+      ...(ogImage ? { image: ogImage } : {}),
+      ...(geo ? {
+        contentLocation: {
+          '@type': 'Place',
+          name: geo.placename || 'Xochimilco, Ciudad de México',
+          address: { '@type': 'PostalAddress', addressLocality: 'Xochimilco', addressRegion: 'Ciudad de México', addressCountry: 'MX' },
+          ...(geo.position ? { geo: { '@type': 'GeoCoordinates', latitude: Number(geo.position.split(';')[0]), longitude: Number(geo.position.split(';')[1]) } } : {}),
+        },
+      } : {}),
+    } : null);
+
+    if (finalSchema) {
       let scriptSchema = document.querySelector('script[data-schema="page"]');
       if (!scriptSchema) {
         scriptSchema = document.createElement('script');
@@ -131,7 +161,7 @@ export default function SeoHead({
         scriptSchema.setAttribute('data-schema', 'page');
         document.head.appendChild(scriptSchema);
       }
-      scriptSchema.textContent = JSON.stringify(schema);
+      scriptSchema.textContent = JSON.stringify(finalSchema);
     }
 
     // Language attribute

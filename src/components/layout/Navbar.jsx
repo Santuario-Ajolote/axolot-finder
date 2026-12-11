@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, User, LogIn, ShieldCheck, ChevronDown, Waves, Leaf } from 'lucide-react';
+import { Menu, User, LogIn, ShieldCheck, ChevronDown, Waves, Leaf, Building2 } from 'lucide-react';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
 import { useLang } from '@/lib/LanguageContext';
 import { useAuth } from '@/lib/AuthContext';
@@ -14,18 +14,17 @@ import { base44 } from '@/api/base44Client';
 export default function Navbar() {
   const location = useLocation();
   const [open, setOpen] = useState(false);
+
   const { lang } = useLang();
   const { user } = useAuth();
 
   const navLinks = [
     { path: '/science', label: lang === 'es' ? 'Observatorio' : 'Observatory', shortLabel: lang === 'es' ? 'Observatorio' : 'Observatory', icon: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/7fd5b087c_Flor1verdenegativo.png' },
     { path: '/acciones-2026', label: 'Acciones 2026', shortLabel: 'Acciones 2026', icon: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/ddbb9330d_Hombreverdenegativo1.png' },
-    { path: '/voluntariado', label: lang === 'es' ? 'Voluntariado' : 'Volunteer', shortLabel: 'Voluntariado', icon: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/a7483fcf4_Manoverdepositivo1.png' },
-    { path: '/asistente-legal-anp', label: lang === 'es' ? 'Abogado ANP' : 'ANP Lawyer', shortLabel: lang === 'es' ? 'Abogado ANP' : 'ANP Lawyer', icon: 'https://media.base44.com/images/public/6a0001949163ade945a0c48b/7fd5b087c_Flor1verdenegativo.png' },
   ];
 
   return (
-    <nav className="sticky top-0 z-50 backdrop-blur-xl bg-background/80 border-b border-border/50">
+    <nav className="sticky top-0 z-50 backdrop-blur-xl bg-background/80 border-b border-border/50 pt-[env(safe-area-inset-top)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-3 group">
@@ -93,12 +92,35 @@ export default function Navbar() {
                  </DropdownMenuItem>
                  </DropdownMenuContent>
                  </DropdownMenu>
-                 <Link to="/quienes-somos">
-                  <Button size="sm" className="ml-2 bg-emerald-800 text-white hover:bg-emerald-900 font-semibold shadow-md">
-                    <img src="https://media.base44.com/images/public/6a0001949163ade945a0c48b/836a3578e_Laptopverdenegativo.png" alt="" className="w-5 h-5 rounded object-cover" />
-                    {lang === 'es' ? 'Quiénes Somos' : 'About Us'}
-                  </Button>
-                </Link>
+                <DropdownMenu>
+                  <DropdownMenuTrigger asChild>
+                    <Button size="sm" className="ml-2 bg-emerald-800 text-white hover:bg-emerald-900 font-semibold shadow-md">
+                      <img src="https://media.base44.com/images/public/6a0001949163ade945a0c48b/836a3578e_Laptopverdenegativo.png" alt="" className="w-5 h-5 rounded object-cover" />
+                      {lang === 'es' ? 'Quiénes Somos' : 'About Us'}
+                      <ChevronDown className="w-3.5 h-3.5" />
+                    </Button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent align="end" className="w-60">
+                    <DropdownMenuItem asChild>
+                      <Link to="/quienes-somos" className="flex items-center gap-2 cursor-pointer">
+                        <img src="https://media.base44.com/images/public/6a0001949163ade945a0c48b/836a3578e_Laptopverdenegativo.png" alt="" className="w-4 h-4 rounded object-cover" />
+                        <div className="flex flex-col">
+                          <span className="font-medium">{lang === 'es' ? 'Quiénes Somos' : 'About Us'}</span>
+                          <span className="text-xs text-muted-foreground">{lang === 'es' ? 'Santuario Ajolote' : 'Santuario Ajolote'}</span>
+                        </div>
+                      </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem asChild>
+                      <Link to="/cima" className="flex items-center gap-2 cursor-pointer">
+                        <Building2 className="w-4 h-4 text-emerald-700" />
+                        <div className="flex flex-col">
+                          <span className="font-medium">CIMA A.C.</span>
+                          <span className="text-xs text-muted-foreground">{lang === 'es' ? 'Asociación civil' : 'Civil association'}</span>
+                        </div>
+                      </Link>
+                    </DropdownMenuItem>
+                  </DropdownMenuContent>
+                </DropdownMenu>
               {user ? (
                 <>
                   <Link to="/profile" className="ml-1">
@@ -185,10 +207,27 @@ export default function Navbar() {
                       </DropdownMenuItem>
                     </DropdownMenuContent>
                   </DropdownMenu>
+                    <p className="mt-3 px-1 text-[10px] font-bold uppercase tracking-widest text-muted-foreground">
+                      {lang === 'es' ? 'Quiénes Somos' : 'About Us'}
+                    </p>
                     <Link to="/quienes-somos" onClick={() => setOpen(false)}>
-                      <Button className="w-full bg-emerald-800 text-white hover:bg-emerald-900 font-semibold shadow-md mt-2">
+                      <Button className="w-full justify-start gap-2 bg-emerald-800 text-white hover:bg-emerald-900 font-semibold shadow-md">
                         <img src="https://media.base44.com/images/public/6a0001949163ade945a0c48b/836a3578e_Laptopverdenegativo.png" alt="" className="w-5 h-5 rounded object-cover" />
-                        {lang === 'es' ? 'Quiénes Somos' : 'About Us'}
+                        <span className="flex flex-col items-start leading-tight">
+                          <span>{lang === 'es' ? 'Quiénes Somos' : 'About Us'}</span>
+                          <span className="text-[10px] font-normal text-white/70">Santuario Ajolote</span>
+                        </span>
+                      </Button>
+                    </Link>
+                    <Link to="/cima" onClick={() => setOpen(false)}>
+                      <Button className="w-full justify-start gap-2 bg-emerald-50 text-emerald-900 hover:bg-emerald-100 border border-emerald-200 font-semibold shadow-sm">
+                        <Building2 className="w-5 h-5" />
+                        <span className="flex flex-col items-start leading-tight">
+                          <span>CIMA A.C.</span>
+                          <span className="text-[10px] font-normal text-emerald-900/60">
+                            {lang === 'es' ? 'Asociación civil' : 'Civil association'}
+                          </span>
+                        </span>
                       </Button>
                     </Link>
                   {user ? (

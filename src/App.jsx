@@ -16,6 +16,7 @@ import useSystemTheme from '@/hooks/useSystemTheme';
 
 // Páginas cargadas bajo demanda — reduce el bundle inicial
 const Home = lazy(() => import('@/pages/Home'));
+const RegistroRemeros = lazy(() => import('@/pages/RegistroRemeros'));
 const Sightings = lazy(() => import('@/pages/Sightings'));
 const Genetics = lazy(() => import('@/pages/Genetics'));
 const ConservationMap = lazy(() => import('@/pages/ConservationMap'));
@@ -71,6 +72,9 @@ const TurismoPlayaCocinas = lazy(() => import('@/pages/TurismoPlayaCocinas'));
 const Playa = lazy(() => import('@/pages/Playa'));
 const Clasificados = lazy(() => import('@/pages/Clasificados'));
 const Noticias = lazy(() => import('@/pages/Noticias'));
+const SaludHumedal = lazy(() => import('@/pages/SaludHumedal'));
+const RanchitoBarrio18 = lazy(() => import('@/pages/RanchitoBarrio18'));
+const ElOjoEnElCielo = lazy(() => import('@/pages/ElOjoEnElCielo'));
 const Kizaman = lazy(() => import('@/pages/Kizaman'));
 const AsistenteLegalANP = lazy(() => import('@/pages/AsistenteLegalANP'));
 const Cima = lazy(() => import('@/pages/Cima'));
@@ -101,7 +105,7 @@ const AuthenticatedApp = () => {
   }
 
   // Allow public routes without login
-  const publicRoutes = ['/voluntariado', '/oauth/consent'];
+  const publicRoutes = ['/voluntariado', '/oauth/consent', '/registro'];
   const isPublicRoute = publicRoutes.some(r => window.location.pathname.startsWith(r));
 
   if (authError && !isPublicRoute) {
@@ -118,6 +122,7 @@ const AuthenticatedApp = () => {
     <Routes>
       <Route element={<AppLayout />}>
         <Route path="/" element={<Home />} />
+        <Route path="/registro" element={<RegistroRemeros />} />
         <Route path="/sightings" element={<Sightings />} />
         <Route path="/genetics" element={<Genetics />} />
         <Route path="/map" element={<ConservationMap />} />
@@ -177,6 +182,10 @@ const AuthenticatedApp = () => {
         <Route path="/playa" element={<Playa />} />
         <Route path="/clasificados" element={<Clasificados />} />
         <Route path="/noticias" element={<Noticias />} />
+        <Route path="/salud-del-humedal" element={<SaludHumedal />} />
+        <Route path="/el-ranchito-barrio-18" element={<RanchitoBarrio18 />} />
+        <Route path="/satelite" element={<ElOjoEnElCielo />} />
+        <Route path="/el-ojo-en-el-cielo" element={<Navigate to="/satelite" replace />} />
         <Route path="/entrevistas" element={<Entrevistas />} />
         <Route path="/entrevistas/luis-abel-bastida-xochimilco" element={<EntrevistaBastida />} />
         <Route path="/sos-atenco" element={<SosAtenco />} />

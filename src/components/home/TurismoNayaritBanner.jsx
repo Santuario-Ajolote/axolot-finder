@@ -49,7 +49,7 @@ export default function TurismoNayaritBanner({ lang = 'es' }) {
 
   return (
     <section className="py-6 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         <div className="flex items-center gap-2 mb-3">
           <span className="w-2 h-5 bg-cyan-600 rounded-full animate-pulse" />
           <span className="text-[11px] font-bold uppercase tracking-widest text-cyan-700">

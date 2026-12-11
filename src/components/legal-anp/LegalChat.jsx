@@ -3,7 +3,7 @@ import ReactMarkdown from 'react-markdown';
 import { base44 } from '@/api/base44Client';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
-import { Scale, Send, Loader2 } from 'lucide-react';
+import { Scale, Send, Loader2, ArrowUpRight, Sparkles } from 'lucide-react';
 
 const AGENT = 'abogado_anp';
 const STORAGE_KEY = 'anp_legal_conversation';
@@ -82,13 +82,21 @@ export default function LegalChat() {
   };
 
   return (
-    <div className="rounded-2xl border border-emerald-200 bg-white shadow-sm overflow-hidden">
-      <div className="flex items-center gap-2 px-4 py-3 bg-emerald-900 text-white">
-        <Scale className="w-4 h-4" />
-        <p className="text-sm font-bold">Consulta legal del ANP</p>
+    <div className="rounded-3xl border border-emerald-200 bg-white shadow-lg overflow-hidden">
+      <div className="relative flex items-center gap-2.5 px-4 py-3.5 bg-gradient-to-r from-emerald-950 via-emerald-900 to-teal-800 text-white">
+        <div className="w-9 h-9 rounded-xl bg-amber-400 flex items-center justify-center flex-shrink-0 shadow">
+          <Scale className="w-4 h-4 text-emerald-950" />
+        </div>
+        <div className="min-w-0">
+          <p className="text-sm font-bold leading-tight">Abogado del ANP</p>
+          <p className="text-[10px] text-emerald-100/80 leading-tight flex items-center gap-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            Compendio Legal Virtual · en línea
+          </p>
+        </div>
       </div>
 
-      <div className="h-[420px] overflow-y-auto px-4 py-4 space-y-4 bg-emerald-50/40">
+      <div className="h-[440px] overflow-y-auto px-3.5 py-4 space-y-3.5 bg-gradient-to-b from-emerald-50/70 to-white">
         {loading && (
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             <Loader2 className="w-4 h-4 animate-spin" /> Abriendo el despacho…
@@ -96,19 +104,26 @@ export default function LegalChat() {
         )}
 
         {!loading && messages.length === 0 && (
-          <div className="text-sm text-muted-foreground space-y-3">
-            <p>
-              Pregunta qué está permitido y qué no dentro del Área Natural Protegida de Xochimilco. El asistente cita la ley
-              aplicable, la autoridad competente y el canal oficial para denunciar.
-            </p>
-            <div className="flex flex-col gap-2">
+          <div className="space-y-3">
+            <div className="rounded-2xl border border-emerald-200 bg-white p-3.5 shadow-sm">
+              <p className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-emerald-800 mb-1.5">
+                <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                Cómo te ayuda
+              </p>
+              <p className="text-xs text-foreground/75 leading-relaxed">
+                Pregunta qué está permitido dentro del Área Natural Protegida de Xochimilco. El asistente
+                cita la ley aplicable, la autoridad competente y el canal oficial para denunciar.
+              </p>
+            </div>
+            <div className="space-y-2">
               {SUGERENCIAS.map((s) => (
                 <button
                   key={s}
                   onClick={() => send(s)}
-                  className="text-left text-xs font-medium rounded-xl border border-emerald-200 bg-white px-3 py-2 hover:bg-emerald-50 transition-colors"
+                  className="group flex items-center justify-between gap-2 w-full text-left text-xs font-medium rounded-xl border border-emerald-200 bg-white px-3 py-2.5 hover:border-emerald-400 hover:bg-emerald-50/60 transition-colors"
                 >
-                  {s}
+                  <span>{s}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 group-hover:text-emerald-800" />
                 </button>
               ))}
             </div>
@@ -116,19 +131,24 @@ export default function LegalChat() {
         )}
 
         {messages.map((message, i) => (
-          <div key={i} className={message.role === 'user' ? 'flex justify-end' : 'flex justify-start'}>
+          <div key={i} className={message.role === 'user' ? 'flex justify-end' : 'flex justify-start gap-2'}>
+            {message.role !== 'user' && (
+              <div className="w-7 h-7 rounded-lg bg-emerald-900 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <Scale className="w-3.5 h-3.5 text-amber-300" />
+              </div>
+            )}
             <div
               className={
                 message.role === 'user'
-                  ? 'max-w-[85%] rounded-2xl rounded-br-sm bg-emerald-800 text-white px-3.5 py-2 text-sm whitespace-pre-wrap'
-                  : 'max-w-full rounded-2xl rounded-bl-sm bg-white border border-emerald-100 px-3.5 py-2.5 text-sm'
+                  ? 'max-w-[85%] rounded-2xl rounded-br-sm bg-emerald-800 text-white px-3.5 py-2 text-sm whitespace-pre-wrap shadow-sm'
+                  : 'max-w-full rounded-2xl rounded-bl-sm bg-white border border-emerald-100 px-3.5 py-2.5 text-sm shadow-sm'
               }
             >
               {message.content &&
                 (message.role === 'user' ? (
                   message.content
                 ) : (
-                  <ReactMarkdown className="prose prose-sm max-w-none prose-headings:font-heading prose-headings:text-emerald-950 prose-strong:text-emerald-900 prose-a:text-emerald-700">
+                  <ReactMarkdown className="prose prose-sm max-w-none prose-headings:font-heading prose-headings:text-emerald-950 prose-strong:text-emerald-900 prose-a:text-emerald-700 prose-p:my-1.5">
                     {message.content}
                   </ReactMarkdown>
                 ))}
@@ -138,7 +158,7 @@ export default function LegalChat() {
         ))}
 
         {waiting && (
-          <div className="flex items-center gap-2 text-xs text-muted-foreground">
+          <div className="flex items-center gap-2 text-xs text-muted-foreground pl-9">
             <Loader2 className="w-3.5 h-3.5 animate-spin" /> Revisando la legislación aplicable…
           </div>
         )}
@@ -159,12 +179,12 @@ export default function LegalChat() {
             }}
             rows={2}
             placeholder="Escribe tu pregunta legal sobre el ANP…"
-            className="resize-none text-sm"
+            className="resize-none text-sm rounded-xl border-emerald-200 focus-visible:ring-emerald-600"
           />
           <Button
             onClick={() => send()}
             disabled={!text.trim() || waiting || !conversation}
-            className="h-10 w-10 p-0 bg-emerald-700 hover:bg-emerald-800"
+            className="h-11 w-11 p-0 rounded-xl bg-emerald-800 hover:bg-emerald-900 shadow"
             aria-label="Enviar"
           >
             <Send className="w-4 h-4" />
